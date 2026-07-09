@@ -1,0 +1,55 @@
+.why{
+    background:#111;
+    color:white;
+    padding:90px 8%;
+}
+
+.why h2{
+    text-align:center;
+    font-size:2.5rem;
+    margin-bottom:50px;
+}
+
+.why-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:30px;
+}
+
+.why-card{
+    background:#1d1d1d;
+    padding:35px 25px;
+    border-radius:18px;
+    text-align:center;
+    transition:.3s;
+    border:1px solid transparent;
+}
+
+.why-card:hover{
+    transform:translateY(-8px);
+    border-color:#d4af37;
+}
+
+.icon{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+.why-card h3{
+    margin-bottom:15px;
+}
+
+.why-card p{
+    color:#bbb;
+    line-height:1.7;
+}
+.why-card{
+transition:.35s;
+border:1px solid transparent;
+}
+
+.why-card:hover{
+transform:translateY(-10px);
+border-color:#c9a227;
+box-shadow:0 0 35px rgba(201,162,39,.18);
+}

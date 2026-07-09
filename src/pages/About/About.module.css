@@ -1,0 +1,434 @@
+.about {
+  width: 100%;
+  background: #0b0b0b;
+  color: #fff;
+}
+
+/* ================= HERO ================= */
+
+.hero {
+  max-width: 1400px;
+  margin: auto;
+  padding: 100px 8%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 70px;
+  align-items: center;
+}
+
+.heroContent span {
+  color: #d4af37;
+  font-size: 0.95rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.heroContent h1 {
+  margin: 20px 0;
+  font-size: 4rem;
+  line-height: 1.15;
+  font-weight: 800;
+}
+
+.heroContent h1 span {
+  color: #d4af37;
+}
+
+.heroContent p {
+  color: #cfcfcf;
+  line-height: 1.9;
+  font-size: 1.05rem;
+  margin-bottom: 35px;
+}
+
+.heroButtons {
+  display: flex;
+  gap: 18px;
+}
+
+.primaryBtn,
+.secondaryBtn {
+  text-decoration: none;
+  padding: 15px 34px;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: .35s;
+}
+
+.primaryBtn {
+  background: #d4af37;
+  color: #111;
+}
+
+.primaryBtn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 35px rgba(212,175,55,.35);
+}
+
+.secondaryBtn {
+  border: 2px solid #d4af37;
+  color: #d4af37;
+}
+
+.secondaryBtn:hover {
+  background: #d4af37;
+  color: #111;
+}
+
+.heroImage img {
+  width: 100%;
+  border-radius: 22px;
+  object-fit: cover;
+  box-shadow: 0 25px 60px rgba(0,0,0,.55);
+  transition: .4s;
+}
+
+.heroImage img:hover {
+  transform: scale(1.03);
+}
+
+/* ================= STORY ================= */
+
+.story {
+  max-width: 1400px;
+  margin: auto;
+  padding: 100px 8%;
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 70px;
+  align-items: center;
+}
+
+.storyImage img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+.storyContent span {
+  color: #d4af37;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.storyContent h2 {
+  margin: 18px 0 28px;
+  font-size: 2.8rem;
+}
+
+.storyContent p {
+  color: #cfcfcf;
+  line-height: 1.9;
+  margin-bottom: 20px;
+}
+
+/* ================= MISSION ================= */
+
+.missionVision {
+  max-width: 1400px;
+  margin: auto;
+  padding: 0 8% 100px;
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 30px;
+}
+
+.card {
+  background: #161616;
+  border: 1px solid rgba(255,255,255,.08);
+  border-radius: 18px;
+  padding: 45px;
+  transition: .35s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  border-color: #d4af37;
+}
+
+.icon {
+  font-size: 3rem;
+  color: #d4af37;
+  margin-bottom: 20px;
+}
+
+.card h3 {
+  margin-bottom: 15px;
+  font-size: 1.6rem;
+}
+
+.card p {
+  color: #cfcfcf;
+  line-height: 1.8;
+}
+
+/* ================= SECTION TITLE ================= */
+
+.sectionTitle {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.sectionTitle span {
+  color: #d4af37;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.sectionTitle h2 {
+  margin-top: 15px;
+  font-size: 2.8rem;
+}
+
+/* ================= WHY ================= */
+
+.why {
+  max-width: 1400px;
+  margin: auto;
+  padding: 100px 8%;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 25px;
+}
+
+.feature {
+  background: #171717;
+  padding: 40px 30px;
+  border-radius: 18px;
+  text-align: center;
+  transition: .35s;
+  border: 1px solid transparent;
+}
+
+.feature:hover {
+  transform: translateY(-8px);
+  border-color: #d4af37;
+}
+
+.feature svg {
+  font-size: 2.7rem;
+  color: #d4af37;
+  margin-bottom: 20px;
+}
+
+.feature h3 {
+  margin-bottom: 15px;
+}
+
+.feature p {
+  color: #cfcfcf;
+  line-height: 1.8;
+}
+/* ================= STATS ================= */
+
+.stats {
+  max-width: 1400px;
+  margin: auto;
+  padding: 100px 8%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.stat {
+  background: #161616;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  padding: 40px 25px;
+  text-align: center;
+  transition: 0.35s;
+}
+
+.stat:hover {
+  transform: translateY(-8px);
+  border-color: #d4af37;
+  box-shadow: 0 15px 40px rgba(212, 175, 55, 0.18);
+}
+
+.statIcon {
+  font-size: 2.8rem;
+  color: #d4af37;
+  margin-bottom: 20px;
+}
+
+.stat h2 {
+  font-size: 2.4rem;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.stat p {
+  color: #cfcfcf;
+}
+
+/* ================= GALLERY ================= */
+
+.gallery {
+  max-width: 1400px;
+  margin: auto;
+  padding: 100px 8%;
+}
+
+.galleryGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.galleryItem {
+  overflow: hidden;
+  border-radius: 18px;
+}
+
+.galleryItem img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  display: block;
+  transition: 0.45s;
+}
+
+.galleryItem:hover img {
+  transform: scale(1.08);
+}
+
+/* ================= CTA ================= */
+
+.cta {
+  max-width: 1400px;
+  margin: 100px auto;
+  padding: 80px 8%;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #1d1d1d, #111);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.ctaContent {
+  max-width: 760px;
+  margin: auto;
+  text-align: center;
+}
+
+.ctaContent span {
+  color: #d4af37;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.ctaContent h2 {
+  font-size: 3rem;
+  margin: 20px 0;
+}
+
+.ctaContent p {
+  color: #cfcfcf;
+  line-height: 1.9;
+  margin-bottom: 35px;
+}
+
+.ctaButtons {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 1100px) {
+  .hero,
+  .story {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .heroButtons,
+  .ctaButtons {
+    justify-content: center;
+  }
+
+  .missionVision {
+    grid-template-columns: 1fr;
+  }
+
+  .features {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .galleryGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .hero,
+  .story,
+  .why,
+  .gallery,
+  .stats,
+  .cta {
+    padding: 70px 6%;
+  }
+
+  .heroContent h1 {
+    font-size: 2.8rem;
+  }
+
+  .storyContent h2,
+  .sectionTitle h2,
+  .ctaContent h2 {
+    font-size: 2.1rem;
+  }
+
+  .features,
+  .stats,
+  .galleryGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .heroButtons,
+  .ctaButtons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .primaryBtn,
+  .secondaryBtn {
+    text-align: center;
+  }
+
+  .galleryItem img {
+    height: 260px;
+  }
+}
+
+@media (max-width: 480px) {
+  .heroContent h1 {
+    font-size: 2.2rem;
+  }
+
+  .storyContent h2,
+  .sectionTitle h2,
+  .ctaContent h2 {
+    font-size: 1.8rem;
+  }
+
+  .card,
+  .feature,
+  .stat {
+    padding: 30px 22px;
+  }
+
+  .heroImage img,
+  .storyImage img,
+  .galleryItem {
+    border-radius: 14px;
+  }
+}

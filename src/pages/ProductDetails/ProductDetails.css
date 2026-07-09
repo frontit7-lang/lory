@@ -1,0 +1,247 @@
+.product-page {
+  padding: 80px 8%;
+  background: #0f0f0f;
+  color: white;
+  min-height: 100vh;
+}
+
+/* TOP SECTION */
+.top-section {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+/* ================= GALLERY ================= */
+.gallery {
+  flex: 1;
+  min-width: 300px;
+}
+
+.main-image img {
+  width: 100%;
+  border-radius: 15px;
+  background: #1a1a1a;
+}
+
+.thumbs {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+.thumbs img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  cursor: pointer;
+  border-radius: 8px;
+  border: 2px solid transparent;
+  transition: 0.3s;
+}
+
+.thumbs img:hover {
+  transform: scale(1.05);
+}
+
+.thumbs .active {
+  border: 2px solid #c9a227;
+}
+
+/* ================= INFO ================= */
+.info {
+  flex: 1;
+  min-width: 300px;
+}
+
+.info h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.rating {
+  color: #c9a227;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 1.8rem;
+  color: #c9a227;
+}
+
+.price span {
+  text-decoration: line-through;
+  color: #777;
+  font-size: 1rem;
+  margin-left: 10px;
+}
+
+.stock {
+  margin: 10px 0;
+  color: #4caf50;
+}
+
+/* ================= QUANTITY ================= */
+.qty {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.qty button {
+  width: 35px;
+  height: 35px;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  background: #222;
+  color: white;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.qty button:hover {
+  background: #333;
+}
+
+/* ================= BUTTONS ================= */
+.add {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background: #c9a227;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.add:hover {
+  background: #d6b23a;
+}
+
+.whatsapp {
+  display: block;
+  text-align: center;
+  padding: 12px;
+  margin-top: 10px;
+  background: #25d366;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.whatsapp:hover {
+  background: #1fb857;
+}
+
+/* ================= VIDEO ================= */
+.video-section {
+  margin-top: 60px;
+  text-align: center;
+}
+
+.video-section h2 {
+  margin-bottom: 15px;
+}
+
+.video {
+  width: 55%;
+  max-width: 550px;
+  display: block;
+  margin: 20px auto;
+  border-radius: 14px;
+  border: 2px solid #c9a227;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.6);
+  background: #000;
+}
+
+/* ================= BOTTOM ================= */
+.bottom-section {
+  display: flex;
+  gap: 40px;
+  margin-top: 50px;
+  flex-wrap: wrap;
+}
+
+.description,
+.specs {
+  flex: 1;
+  min-width: 300px;
+}
+
+.description ul {
+  margin-top: 10px;
+}
+
+.description li {
+  margin-bottom: 8px;
+  color: #ccc;
+}
+
+/* ================= SPECS ================= */
+.spec-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #222;
+}
+
+/* ================= RELATED ================= */
+.related {
+  margin-top: 60px;
+}
+
+.related h2 {
+  margin-bottom: 20px;
+}
+
+.related-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+}
+
+.related-card {
+  background: #1a1a1a;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.related-card:hover {
+  transform: translateY(-5px);
+}
+
+.related-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+/* ================= NOT FOUND ================= */
+.not-found {
+  color: white;
+  text-align: center;
+  margin-top: 100px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .top-section {
+    flex-direction: column;
+  }
+
+  .video {
+    width: 90%;
+  }
+
+  .info h1 {
+    font-size: 1.6rem;
+  }
+}
